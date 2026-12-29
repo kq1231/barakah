@@ -1,16 +1,16 @@
-# barakah
+# Barakah
 
-A new Flutter project.
+A personal finance app for accounts, transactions, budgets and savings, built with Flutter.
 
-## Getting Started
+**This is unfinished.** Accounts work, and transactions were in progress when I stopped in June 2025. The other screens are mostly design.
 
-This project is a starting point for a Flutter application.
+- `lib/design_system/` holds the building blocks, from small atoms up to full page templates.
+- `lib/features/` has one folder per feature.
+- `docs/` has the plans, including how transactions and entries fit together.
 
-A few resources to get you started if this is your first Flutter project:
+It uses Riverpod for state and [ObjectBox](https://objectbox.io/) for storage on the device.
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
